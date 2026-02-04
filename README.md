@@ -1,3 +1,69 @@
+# Project Name
+Checkpoint 1 – Initial Build (Feb 4, 2026)
+
+## Project Description
+This is a web application developed using Laravel as part of our course requirement.
+The project is currently in its initial build stage.
+
+## Current Status (Checkpoint 1)
+
+### ✅ Features Already Working
+- Laravel project successfully set up
+- Project runs locally using `php artisan serve`
+- Basic login / registration page UI created
+- Routes are working
+
+### 🔧 Features To Be Done
+- Database configuration and migrations
+- User authentication logic
+- Form validation
+- Dashboard page
+- UI improvements
+
+### 👥 Task Distribution
+- **John Michael Cajes** – Laravel setup, routes, login page UI
+- **Member 2** – Page layout and styling
+- **Member 3** – Documentation and testing
+
+## How to Run the Project Locally
+1. Clone the repository
+2. Run `composer install`
+3. Copy `.env.example` to `.env`
+4. Run `php artisan key:generate`
+5. Run `php artisan serve`
+6. Open `http://127.0.0.1:8000`
+
+## Screenshots
+- Project running locally
+- Login / registration page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">

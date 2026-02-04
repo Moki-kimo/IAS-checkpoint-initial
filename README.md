@@ -1,4 +1,4 @@
-# Project Name
+scattter
 Checkpoint 1 – Initial Build (Feb 4, 2026)
 
 ## Project Description
@@ -22,8 +22,8 @@ The project is currently in its initial build stage.
 
 ### 👥 Task Distribution
 - **John Michael Cajes** – Laravel setup, routes, login page UI
-- **Member 2** – Page layout and styling
-- **Member 3** – Documentation and testing
+- **Jaypee torion** – idea ang suggestion
+- **king jims liagoso** – Documentantaion
 
 ## How to Run the Project Locally
 1. Clone the repository
@@ -32,10 +32,6 @@ The project is currently in its initial build stage.
 4. Run `php artisan key:generate`
 5. Run `php artisan serve`
 6. Open `http://127.0.0.1:8000`
-
-## Screenshots
-- Project running locally
-- Login / registration page
 
 
 
